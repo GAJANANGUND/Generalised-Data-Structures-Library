@@ -1228,5 +1228,6 @@ int main()
     sobj->Display();
     iRet = sobj->Count();
     cout << "Number of nodes are : " << iRet << endl;
-    return 0;
+    
+    return EXIT_SUCCESS;
 }
